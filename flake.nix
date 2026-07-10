@@ -13,6 +13,7 @@
         let pkgs = import nixpkgs { inherit system; };
         in {
           netclaw = pkgs.callPackage ./package.nix { };
+          skillserver = pkgs.callPackage ./skillserver.nix { };
           default = self.packages.${system}.netclaw;
         });
 
