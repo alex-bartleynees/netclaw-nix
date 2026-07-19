@@ -11,20 +11,20 @@
 }:
 
 let
-  version = "0.3.1";
+  version = "0.4.0";
 
   platforms = {
     x86_64-linux = {
       rid = "linux-x64";
-      sha256 = "28ef16f228dea84219b9ebcbf57f239840f5ba2086f535c320dbe6eaafd553e1";
+      sha256 = "c9a661d9a1afd93718009c77a8d763f7ed332cf2273cebf826e330b9f6e69e98";
     };
     aarch64-linux = {
       rid = "linux-arm64";
-      sha256 = "b6cfacb5f4e04c134da12f4a3adfb77cc0b6b258c97e5bde4d2af443f7380071";
+      sha256 = "6a626bc5b5e22d190d2304e00557e6b7734d563a980ea532c995ec4f878103fa";
     };
     aarch64-darwin = {
       rid = "osx-arm64";
-      sha256 = "17486f7915d16dd6608da818abae8cba81939667cdd434f7ccc3232c95d46d5a";
+      sha256 = "188746a539b701346970fe8682c7416dcd0daa3154ca2b62591b4b717285f5cf";
     };
   };
 
