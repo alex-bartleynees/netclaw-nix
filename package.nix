@@ -11,23 +11,23 @@
 }:
 
 let
-  version = "0.25.1";
+  version = "0.28.5";
 
   platforms = {
     x86_64-linux = {
       rid = "linux-x64";
-      cliSha256    = "5a12238c24e2ddad704501cc0077cf240d4bd3b4d4c32f6d088010846c99b247";
-      daemonSha256 = "740aab49bebf0fea3c6af0708523c4b57165a5aa898cb8193b520b6bbda36aed";
+      cliSha256    = "f9bce4dbd11bed697bf6f7964ff87debffbb21eb3cee238a34b0eaa7a49d0e94";
+      daemonSha256 = "28b87ebf71e868e56c5ca08584e79510d27862fcf16d0b488cdb270ec530468c";
     };
     aarch64-linux = {
       rid = "linux-arm64";
-      cliSha256    = "46aa7142653b22185e91485b68e9a8a1ee0cb47fcf2025db4173dbfa059a620b";
-      daemonSha256 = "6e4cbb4eb339c62f3a3a824cb6fdcc5eb07542896e3541dfa692e94b3c778af0";
+      cliSha256    = "9d9bd2f45c0d357f4f3096113c66f86f676fa05be0b4a6a02236bf9d1804425c";
+      daemonSha256 = "62e5f2785f6687fdc8418128fbc882a90eabadce941aca811787f2913913a1a6";
     };
     aarch64-darwin = {
       rid = "osx-arm64";
-      cliSha256    = "6eeecb791a7ed75e21db0a8e93fa77343489acf67a57bf5cf1363f23cba03401";
-      daemonSha256 = "287f743d66bab9ea6f0280dc84187eb5512410941692aad5b0b9d17af2dc58db";
+      cliSha256    = "0c1007c794e154aceeadbcc19b958739cce2b4832df1e11d857bb4620ee31959";
+      daemonSha256 = "87a6129f17d2f493b8af0663b68894d0abe70021efc657fc94138e4db69c5490";
     };
   };
 
